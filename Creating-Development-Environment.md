@@ -109,3 +109,31 @@ export DBC="pa-dbc1129.eng.vmware.com"
 export PATH=/build/trees/bin:/build/apps/bin:$PATH
 export TCROOT=/build/toolchain
 ```
+
+My ~/.vimrc file:
+```
+set number
+set noswapfile
+set nobackup
+syntax on
+set autoindent
+set smartindent
+colorscheme slate
+set incsearch
+set hlsearch
+filetype indent on
+filetype plugin on
+filetype plugin indent on
+set t_Co=256
+set bg=dark
+set backspace=indent,eol,start
+set tabstop=4
+set softtabstop=4
+set shiftwidth=4
+set textwidth=80
+set smarttab
+set expandtab
+set statusline=%F%m%r%h%w\ [FORMAT=%{&ff}]\ [TYPE=%Y]\ [ASCII=\%03.3b]\ [HEX=\%02.2B]\ [POS=%04l,%04v][%p%%]\ [LEN=%L]
+set laststatus=2
+set clipboard=unnamedplus
+```
